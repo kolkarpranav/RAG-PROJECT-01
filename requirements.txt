@@ -1,0 +1,26 @@
+# Core Orchestration
+langchain
+langchain-core
+langchain-community
+
+# LLM Integration
+langchain-groq
+
+# Document Ingestion (Loaders)
+pypdf
+docx2txt
+pandas
+
+# Embeddings & Vector Representation
+langchain-huggingface
+sentence-transformers
+tiktoken
+
+# Vector Database (PostgreSQL / pgvector)
+langchain-postgres
+psycopg2-binary
+pgvector
+
+# Environment Management
+python-dotenv
+chromadb
